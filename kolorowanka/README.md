@@ -18,19 +18,22 @@ Gemini, przykładowe polecenie: „Zamień tę kartę w kolorowankę dla dzieci:
 | Raichu V | Brilliant Stars 045 | `raichu-v.png` | full art: Brilliant Stars 158 |
 | Mewtwo V | Pokémon GO 030 | `mewtwo-v.png` | full art: Pokémon GO 072; promo SWSH223, SWSH229 |
 | Mewtwo GX | Hidden Fates 31 | `mewtwo-gx.png` | Shining Legends 39, 72, 76, 78; promo SM196; Shiny Vault SV59 |
+| Charizard V | Brilliant Stars 017 | `charizard-v.png` | — |
+| Mewtwo ex | Paradox Rift 058 | `mewtwo-ex.png` | — |
 
 V-UNION w całości: sklej 4 części w jeden obraz dla Gemini, kontur z Gemini potnij z powrotem na 4:
 
 ```sh
-python3 tools/vunion.py join kolorowanka/kolor/pikachu-v-union      # → kolor/pikachu-v-union.png
-python3 tools/vunion.py split kolorowanka/kontury/pikachu-v-union   # kontury/pikachu-v-union.png → -1…-4.png
+python3 tools/vunion.py join kolorowanka/kolor/pikachu-v-union.png       # ← -1…-4.png
+python3 tools/vunion.py split kolorowanka/kontury/pikachu-v-union.jpeg   # → -1…-4.png
 ```
 
 Druk (z katalogu głównego repo, w skali 100 %):
 
 ```sh
+python3 tools/print_cards.py kolorowanka/a4.txt --scale 1.05 --no-lines -o kolorowanka/a4.pdf   # wszystkie 9 na jednej A4 (max skala)
 python3 tools/print_cards.py kolorowanka/karty.txt --cols 1 --rows 1 --scale 3 --no-lines -o kolorowanka/karty.pdf
 python3 tools/print_cards.py kolorowanka/pikachu-v-union.txt --cols 2 --rows 2 --scale 1.5 --no-lines -o kolorowanka/pikachu-v-union.pdf
 ```
 
-Pliki: PNG (8 bit, bez przeplotu) albo JPG (wtedy zmień rozszerzenie w liście), proporcje karty 63:88 — inne zostaną rozciągnięte.
+Pliki: PNG (8 bit, bez przeplotu) albo JPG/JPEG (rozszerzenie w liście jak w pliku), proporcje karty 63:88 — inne zostaną rozciągnięte.

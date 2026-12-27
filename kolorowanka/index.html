@@ -19,8 +19,10 @@ const CARDS = [
   ['Pikachu V-UNION (całość)', 'pikachu-v-union'], ['Pikachu V-UNION 1/4', 'pikachu-v-union-1'], ['Pikachu V-UNION 2/4', 'pikachu-v-union-2'],
   ['Pikachu V-UNION 3/4', 'pikachu-v-union-3'], ['Pikachu V-UNION 4/4', 'pikachu-v-union-4'],
   ['Raichu V', 'raichu-v'], ['Mewtwo V', 'mewtwo-v'], ['Mewtwo GX', 'mewtwo-gx'],
+  ['Charizard V', 'charizard-v'], ['Mewtwo ex', 'mewtwo-ex'],
 ];
-const fig = (dir, file) => `<figure><img src="${dir}/${file}.png" onerror="this.className='missing'"><figcaption>${dir}/${file}.png</figcaption></figure>`;
+const NEXT_EXT = "this.src.endsWith('.png') ? this.src = this.src.replace(/png$/, 'jpeg') : this.className = 'missing'";
+const fig = (dir, file) => `<figure><img src="${dir}/${file}.png" onerror="${NEXT_EXT}"><figcaption>${dir}/${file}</figcaption></figure>`;
 document.querySelector('main').innerHTML = CARDS.map(([name, file]) =>
   `<section><h2>${name}</h2>${fig('kolor', file)}${fig('kontury', file)}</section>`).join('');
 </script>
