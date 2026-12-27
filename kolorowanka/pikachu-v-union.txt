@@ -1,5 +1,0 @@
-# 4 części = jeden obraz 2×2 na A4; kolejność: góra lewa, góra prawa, dół lewa, dół prawa
-1 kolorowanka/kontury/pikachu-v-union-1.png
-1 kolorowanka/kontury/pikachu-v-union-2.png
-1 kolorowanka/kontury/pikachu-v-union-3.png
-1 kolorowanka/kontury/pikachu-v-union-4.png

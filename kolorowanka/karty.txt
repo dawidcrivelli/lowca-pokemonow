@@ -1,6 +1,0 @@
-# po jednej karcie na stronie A4 (własne pliki z kontury/)
-1 kolorowanka/kontury/raichu-v.jpeg
-1 kolorowanka/kontury/mewtwo-v.jpeg
-1 kolorowanka/kontury/mewtwo-gx.jpeg
-1 kolorowanka/kontury/charizard-v.jpeg
-1 kolorowanka/kontury/mewtwo-ex.jpeg
