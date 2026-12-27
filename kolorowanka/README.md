@@ -14,10 +14,17 @@ Gemini, przykładowe polecenie: „Zamień tę kartę w kolorowankę dla dzieci:
 
 | karta | zestaw, numer | plik | inne wersje |
 |---|---|---|---|
-| Pikachu V-UNION (4 części) | SWSH Black Star Promos SWSH139–142 | `pikachu-v-union-1.png` … `-4.png` | — |
+| Pikachu V-UNION (4 części, do Gemini w całości) | SWSH Black Star Promos SWSH139–142 | `pikachu-v-union.png` → `-1.png` … `-4.png` | — |
 | Raichu V | Brilliant Stars 045 | `raichu-v.png` | full art: Brilliant Stars 158 |
 | Mewtwo V | Pokémon GO 030 | `mewtwo-v.png` | full art: Pokémon GO 072; promo SWSH223, SWSH229 |
 | Mewtwo GX | Hidden Fates 31 | `mewtwo-gx.png` | Shining Legends 39, 72, 76, 78; promo SM196; Shiny Vault SV59 |
+
+V-UNION w całości: sklej 4 części w jeden obraz dla Gemini, kontur z Gemini potnij z powrotem na 4:
+
+```sh
+python3 tools/vunion.py join kolorowanka/kolor/pikachu-v-union      # → kolor/pikachu-v-union.png
+python3 tools/vunion.py split kolorowanka/kontury/pikachu-v-union   # kontury/pikachu-v-union.png → -1…-4.png
+```
 
 Druk (z katalogu głównego repo, w skali 100 %):
 
