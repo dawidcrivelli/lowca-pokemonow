@@ -31,9 +31,9 @@ python3 tools/vunion.py split kolorowanka/kontury/pikachu-v-union.jpeg   # → -
 Druk (z katalogu głównego repo, w skali 100 %):
 
 ```sh
-python3 tools/print_cards.py kolorowanka/a4.txt --no-lines -o kolorowanka/a4.pdf   # wszystkie 9 na jednej A4, prawdziwy rozmiar + linijki
-python3 tools/print_cards.py kolorowanka/karty.txt --cols 1 --rows 1 --scale 3 --no-lines -o kolorowanka/karty.pdf
-python3 tools/print_cards.py kolorowanka/pikachu-v-union.txt --cols 2 --rows 2 --scale 1.5 --no-lines -o kolorowanka/pikachu-v-union.pdf
+python3 tools/print_cards.py kolorowanka/a4.txt -o kolorowanka/a4.pdf   # wszystkie 9 na jednej A4, prawdziwy rozmiar + linijki
+python3 tools/print_cards.py kolorowanka/karty.txt --cols 1 --rows 1 --scale 3 -o kolorowanka/karty.pdf
+python3 tools/print_cards.py kolorowanka/pikachu-v-union.txt --cols 2 --rows 2 --scale 1.5 -o kolorowanka/pikachu-v-union.pdf
 ```
 
 Pliki: PNG (8 bit, bez przeplotu) albo JPG/JPEG (rozszerzenie w liście jak w pliku), proporcje karty 63:88 — inne zostaną rozciągnięte.
