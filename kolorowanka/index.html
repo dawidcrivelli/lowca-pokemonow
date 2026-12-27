@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl">
+<meta charset="utf-8">
+<title>Kolorowanka</title>
+<style>
+  body { font: 16px system-ui, sans-serif; margin: 2em; }
+  section { display: flex; gap: 1em; align-items: flex-start; margin-bottom: 2em; }
+  h2 { width: 10em; margin: 0; font-size: 1.1em; }
+  figure { margin: 0; text-align: center; }
+  img { width: 220px; aspect-ratio: 63 / 88; object-fit: contain; border: 1px solid #ccc; background: #fafafa; }
+  img.missing { opacity: .15; }
+  figcaption { font-size: .8em; color: #666; }
+</style>
+<h1>Kolorowanka</h1>
+<p>Lewo: <code>kolor/</code> (oryginał dla Gemini) · prawo: <code>kontury/</code> (czarno-biała do druku). Wyblakła = jeszcze brak pliku.</p>
+<main></main>
+<script>
+const CARDS = [
+  ['Pikachu V-UNION 1/4', 'pikachu-v-union-1'], ['Pikachu V-UNION 2/4', 'pikachu-v-union-2'],
+  ['Pikachu V-UNION 3/4', 'pikachu-v-union-3'], ['Pikachu V-UNION 4/4', 'pikachu-v-union-4'],
+  ['Raichu V', 'raichu-v'], ['Mewtwo V', 'mewtwo-v'], ['Mewtwo GX', 'mewtwo-gx'],
+];
+const fig = (dir, file) => `<figure><img src="${dir}/${file}.png" onerror="this.className='missing'"><figcaption>${dir}/${file}.png</figcaption></figure>`;
+document.querySelector('main').innerHTML = CARDS.map(([name, file]) =>
+  `<section><h2>${name}</h2>${fig('kolor', file)}${fig('kontury', file)}</section>`).join('');
+</script>
