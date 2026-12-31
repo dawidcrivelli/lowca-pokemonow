@@ -17,5 +17,5 @@
 1 kolorowanka/kontury/greninja-v-union-4.png
 1 kolorowanka/kontury/kyogre-v.jpeg
 1 kolorowanka/kontury/suicune-v.jpeg
-1 kolorowanka/kontury/lapras-vmax.jpeg
-1 kolorowanka/kontury/vaporeon-vmax.jpeg
+1 kolorowanka/kontury/lapras-v.jpeg
+1 kolorowanka/kontury/vaporeon-v.jpeg

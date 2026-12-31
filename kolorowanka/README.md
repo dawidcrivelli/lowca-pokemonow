@@ -35,8 +35,8 @@ Woda (`woda.txt`, 2 strony A4):
 | Blastoise V | SWSH Black Star Promos SWSH101 | `blastoise-v.png` |
 | Kyogre V | Crown Zenith 037 | `kyogre-v.png` |
 | Suicune V | Evolving Skies 031 | `suicune-v.png` |
-| Lapras VMAX | Sword & Shield 050 | `lapras-vmax.png` |
-| Vaporeon VMAX | Evolving Skies 030 | `vaporeon-vmax.png` |
+| Lapras V | Sword & Shield 049 | `lapras-v.png` |
+| Vaporeon V | SWSH Black Star Promos SWSH150 | `vaporeon-v.png` |
 
 V-UNION w całości: sklej 4 części w jeden obraz dla Gemini, kontur z Gemini potnij z powrotem na 4:
 
