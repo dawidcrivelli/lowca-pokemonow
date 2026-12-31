@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-/* tmp/pokeapi/ (node tools/fetch.js) + tools/horizons.json (Pokémony z Horyzontów) + tools/famous.json (sławne z gen. 4–9) + tools/movies.json (filmy) + tools/academy.json (Battle Academy 2022) + tools/pl.json (polskie podpowiedzi i ciekawostki) + tools/attacks_pl.json → js/species.js
+/* tmp/pokeapi/ (node tools/fetch.js) + tools/horizons.json (Pokémony z Horyzontów) + tools/famous.json (sławne z gen. 4–9) + tools/movies.json (filmy) + tools/academy.json (Battle Academy 2022) + tools/album.json (album kart dzieci) + tools/pl.json (polskie podpowiedzi i ciekawostki) + tools/attacks_pl.json → js/species.js
    tmp/en.json: angielskie opisy z Pokédexu, źródło tłumaczeń do tools/pl.json. */
 const fs = require('fs'), path = require('path');
 const DIR = path.join(__dirname, '..', 'tmp', 'pokeapi'), TYPES = 18;
-const HZ = require('./horizons.json'), FAM = require('./famous.json'), MOV = require('./movies.json'), BA = require('./academy.json'), pick = require('./pick_cards.js'), MV = require('./moves.js');
+const HZ = require('./horizons.json'), FAM = require('./famous.json'), MOV = require('./movies.json'), BA = require('./academy.json'), AL = require('./album.json'), pick = require('./pick_cards.js'), MV = require('./moves.js');
 const MOVES_PL = (f => fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : {})(path.join(__dirname, 'moves_pl.json'));
 const { IDS, HZ1, HZ2, LAST } = require('./ids.js');
 const load = p => JSON.parse(fs.readFileSync(path.join(DIR, p.replace(/\//g, '_') + '.json')));
@@ -44,7 +44,8 @@ function cardFx(t = '', name = '') {
   const num = re => +(t.match(re)?.[1]) || undefined, c = t.match(/(?:opponent's Active Pokémon|Defending Pokémon) is now (\w+)/)?.[1];
   const guard = /prevent all damage (?:from and effects of attacks )?done to this Pokémon/.test(t) ? 999 : num(/During your opponent's next turn, this Pokémon takes (\d+) less damage from attacks/);
   const fx = { cond: COND[c], coin: COND[c] && /^Flip a coin\. If heads, (your opponent's Active|the Defending) Pokémon is now/.test(t) ? 1 : 0,
-    fail: /^Flip a coin\. If tails, this attack does nothing\./.test(t) ? 1 : 0,   // ten sam rzut może dawać coś przy orle (np. ochronę) heal: num(/Heal (\d+) damage from this Pokémon/),
+    fail: /^Flip a coin\. If tails, this attack does nothing\./.test(t) ? 1 : 0,   // ten sam rzut może dawać coś przy orle (np. ochronę)
+    heal: num(/Heal (\d+) damage from this Pokémon/),
     bench: num(/(\d+) damage to 1 of your opponent's Benched Pokémon/), self: num(/does (\d+) damage to itself/),
     disc: /Discard all Energy from this Pokémon/.test(t) ? 99 : num(/Discard (\d+) (?:\w+ )?Energy from this Pokémon/) || (/Discard an? (?:\w+ )?Energy from this Pokémon/.test(t) ? 1 : 0),
     foedisc: /[Dd]iscard an? (?:\w+ )?Energy from your opponent's Active Pokémon/.test(t) ? 1 : 0, fdcoin: /^Flip a coin\. If heads, discard an? (?:\w+ )?Energy from your opponent's Active/.test(t) ? 1 : 0,
@@ -106,7 +107,7 @@ for (const i of IDS) {
   const bst = Object.values(st).reduce((a, b) => a + b, 0);
   const flav = en(sp.flavor_text_entries), red = flav.find(f => f.version.name === 'red') || flav[0];
   mons.push({
-    id: i, name: en(sp.names)[0].name, hz1: HZ1.includes(i) || undefined, hz2: HZ2.includes(i) || undefined, fam: [...FAM.fam, ...FAM.family].includes(i) || undefined, m12: MOV.m12.includes(i) || undefined, ba: [...BA.pikachu, ...BA.eevee, ...BA.cinderace].includes(i) || undefined, types: p.types.map(t => t.type.name),
+    id: i, name: en(sp.names)[0].name, hz1: HZ1.includes(i) || undefined, hz2: HZ2.includes(i) || undefined, fam: [...FAM.fam, ...FAM.family].includes(i) || undefined, m12: MOV.m12.includes(i) || undefined, ba: [...BA.pikachu, ...BA.eevee, ...BA.cinderace].includes(i) || undefined, al: [...AL.album, ...AL.family].includes(i) || undefined, types: p.types.map(t => t.type.name),
     hp: st.hp, atk: st.attack, def: st.defense, satk: st['special-attack'], sdef: st['special-defense'], spd: st.speed,
     m: p.height / 10, kg: p.weight / 10, rarity: rarity(sp, bst),
     from: (n => IDS.includes(n) ? n : null)(+sp.evolves_from_species?.url.match(/(\d+)\/$/)[1]),   // Pichu & co. spoza listy pomijamy
@@ -126,7 +127,7 @@ fs.writeFileSync(path.join(__dirname, '..', 'tmp', 'en.json'), JSON.stringify(mo
   ({ id, name, types, genus, flavor, from: from && mons.find(m => m.id === from).name })), null, 1));
 const plFile = path.join(__dirname, 'pl.json'), PL = fs.existsSync(plFile) ? JSON.parse(fs.readFileSync(plFile)) : {};
 const rows = mons.map(({ genus, flavor, ...m }) => JSON.stringify({ ...m, ...PL[m.id] }));
-fs.writeFileSync(path.join(__dirname, '..', 'js', 'species.js'), `/* ================= POKÉDEX: 151 Pokémonów z 1. generacji + Pokémony z serialu Horyzonty (hz1 / hz2: sezon, w którym widać je w serialu) + sławne z gen. 4–9 z ewolucjami (fam) + z filmu „Arceus i Klejnot Życia” (m12) + z talii Battle Academy 2022 (ba) =================
+fs.writeFileSync(path.join(__dirname, '..', 'js', 'species.js'), `/* ================= POKÉDEX: 151 Pokémonów z 1. generacji + Pokémony z serialu Horyzonty (hz1 / hz2: sezon, w którym widać je w serialu) + sławne z gen. 4–9 z ewolucjami (fam) + z filmu „Arceus i Klejnot Życia” (m12) + z talii Battle Academy 2022 (ba) + z albumu kart dzieci z ewolucjami (al) =================
    Wygenerowane: node tools/build_species.js  (dane: PokeAPI, teksty: tools/pl.json)
    hp/atk/def/satk/sdef/spd = statystyki bazowe z gier · m = wzrost, kg = waga · from = z kogo ewoluuje
    mv: 4 ruchy do areny (klucze MOVES, opis pól w tools/build_species.js) · mvx: [[poziom ruchów, 4 ruchy], …] — odblokowane treningiem · CHART: typ ataku → {typ obrońcy: mnożnik}, brak wpisu = ×1

@@ -7,10 +7,10 @@ Wersja Pokémon [Łowcy Dinozaurów](https://dawidcrivelli.github.io/lowca-dinoz
 
 ## Co jest w środku
 
-- **514 Pokémonów**: 151 z Kanto (Red/Blue, seria Indigo), z **2. sezonu Horyzontów** („The Search for Laqua”, HZ046–HZ089) te aktywne w odcinkach
+- **616 Pokémonów**: 151 z Kanto (Red/Blue, seria Indigo), z **2. sezonu Horyzontów** („The Search for Laqua”, HZ046–HZ089) te aktywne w odcinkach
   (wymienione w fabule), z 1. sezonu te, które pojawiają się też w 2. (lista: `tools/horizons.json`), z filmu **„Arceus i Klejnot Życia”** (2009; `tools/movies.json`), z talii **Battle Academy 2022** (Pikachu V, Eevee V, Cinderace V; `tools/academy.json`) oraz **10 najsłynniejszych z nowszych gier** (Lucario, Greninja, Mimikyu,
-  Sylveon, Garchomp, Dragapult, Decidueye, Zoroark, Cinderace, Incineroar; `tools/famous.json`) — wszystkie z ewolucjami potrzebnymi kartom.
-  Dwa filtry naraz: seria / serial (⭐ 🗺️ Kanto, 📺 Horyzonty 1 / 2, 🎬 Arceus (film), 🃏 Battle Academy, 🌟 Sławne) × typ. Niezłapane to czarne sylwetki: „Kto to za Pokémon?”; przytrzymaj sylwetkę, a pokaże kolor i imię (z dźwiękiem: czyta je na głos).
+  Sylveon, Garchomp, Dragapult, Decidueye, Zoroark, Cinderace, Incineroar; `tools/famous.json`) oraz **125 z albumu kart dzieci** z całymi liniami ewolucji (`tools/album.json`, polskie teksty: `tools/pl_album.py`) — wszystkie z ewolucjami potrzebnymi kartom.
+  Dwa filtry naraz: seria / serial (⭐ 🗺️ Kanto, 📺 Horyzonty 1 / 2, 🎬 Arceus (film), 🃏 Battle Academy, 🌟 Sławne, 📒 Album) × typ. Niezłapane to czarne sylwetki: „Kto to za Pokémon?”; przytrzymaj sylwetkę, a pokaże kolor i imię (z dźwiękiem: czyta je na głos).
 - **Polskie podpowiedzi i ciekawostki** z Pokédexu; filtr po typach; wyszukiwarka odporna na literówki.
 - **Poké Ball wg rzadkości**: Poké / Great / Ultra / Master Ball (legendarne).
 - **📺 Odcinki** (w nagłówku) — Horyzonty 2 jak na Netflixie (1–44): Pokémony z odcinka w kolorze, imię po przytrzymaniu („jak się nazywał ten dzisiaj?”);

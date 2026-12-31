@@ -5,7 +5,7 @@
 const fs = require('fs'), path = require('path');
 const API = 'https://pokeapi.co/api/v2/', MIRROR = 'https://raw.githubusercontent.com/PokeAPI/api-data/master/data/api/v2/', DIR = path.join(__dirname, '..', 'tmp', 'pokeapi'), TYPES = 18;
 const TCG = 'https://raw.githubusercontent.com/PokemonTCG/pokemon-tcg-data/master/';   // api.pokemontcg.io bywa niedostępne
-{ learnset } = require('./moves.js'), { IDS } = require('./ids.js');
+const { learnset } = require('./moves.js'), { IDS } = require('./ids.js');
 const MEGA = /^(?!.*female).*-mega(-[xyz])?$/;   // meowstic-female-mega pomijamy: ta sama Mega co samca
 const load = p => JSON.parse(fs.readFileSync(path.join(DIR, p.replace(/\//g, '_') + '.json')));
 // mirror: katalogi po numerze, nie po nazwie (ruchy: numer z adresu w danych Pokémona, formy Mega: z odmian gatunku)

@@ -3063,5 +3063,385 @@
   "kind": "Pokémon Paradoks",
   "hint": "Wielki ognisty stwór jak dawny mamut, z płonącą grzywą i długimi kłami.",
   "fact": "Widziano go bardzo rzadko. Na jednym filmie biega i zieje słupami ognia."
+ },
+ "154": {
+  "kind": "Pokémon Zioło",
+  "hint": "Duży, jasnozielony dinozaur z wielkim różowym kwiatem wokół szyi i dwoma czułkami na głowie.",
+  "fact": "Zapach jego płatków uspokaja — przy nim nikt nie potrafi się długo złościć."
+ },
+ "181": {
+  "kind": "Pokémon Światło",
+  "hint": "Żółty stworek na dwóch nogach, z czarnymi paskami na ogonie i świecącą czerwoną kulą na jego końcu.",
+  "fact": "Koniec ogona świeci tak jasno, że widać go z daleka — jak latarnia morska prowadzi zagubionych do domu."
+ },
+ "208": {
+  "kind": "Pokémon Żelazny Wąż",
+  "hint": "Ogromny, srebrzysty wąż z metalowych głazów, z wielką szczęką.",
+  "fact": "Przez lata był ściskany głęboko pod ziemią i stał się twardszy niż diament."
+ },
+ "230": {
+  "kind": "Pokémon Smok",
+  "hint": "Niebieski konik morski z żółtym brzuchem, kolczastymi płetwami i długim pyszczkiem.",
+  "fact": "Mieszka w podwodnych jaskiniach. Kiedy ziewa, robi w morzu wiry!"
+ },
+ "233": {
+  "kind": "Pokémon Wirtualny",
+  "hint": "Okrągły, różowo-niebieski ptaszek, wygląda jak zrobiony z plastiku, nie ma skrzydeł.",
+  "fact": "To ulepszony komputerowy Pokémon, zbudowany do lotów w kosmos — tylko latać nie umie!"
+ },
+ "250": {
+  "kind": "Pokémon Tęcza",
+  "hint": "Wielki złoto-czerwony ptak z zielono-białymi piórami w ogonie, mieni się wszystkimi kolorami.",
+  "fact": "Legenda mówi, że bez przerwy lata nad światem na siedmiokolorowych skrzydłach, a za nim pojawia się tęcza."
+ },
+ "281": {
+  "kind": "Pokémon Emocje",
+  "hint": "Smukły biało-zielony tancerz w spódniczce, z zieloną fryzurą i dwoma czerwonymi rożkami.",
+  "fact": "Gdy jego trener jest radosny, robi się coraz piękniejszy i tańczy z radości."
+ },
+ "282": {
+  "kind": "Pokémon Uścisk",
+  "hint": "Elegancka postać w długiej białej sukni, z zielonymi włosami i czerwonym rogiem na piersi.",
+  "fact": "Potrafi przewidzieć przyszłość. Gdy trenerowi grozi niebezpieczeństwo, broni go całą swoją mocą."
+ },
+ "304": {
+  "kind": "Pokémon Żelazny Pancerz",
+  "hint": "Mały szary stworek w stalowym hełmie, z niebieskimi oczkami, na czterech krótkich łapkach.",
+  "fact": "Je żelazo z gór. Czasem narobi kłopotu, gdy schrupie kawałek mostu albo szyny kolejowe!"
+ },
+ "305": {
+  "kind": "Pokémon Żelazny Pancerz",
+  "hint": "Szary stwór na czterech łapach, w stalowym pancerzu z dwoma ostrymi rogami.",
+  "fact": "Pije mnóstwo wody ze źródeł, żeby stalowe ciało było mocne. Mieszka przy źródłach pysznej wody."
+ },
+ "306": {
+  "kind": "Pokémon Żelazny Pancerz",
+  "hint": "Wielki stalowy potwór na dwóch nogach, z rogami na głowie i ciężkim ogonem.",
+  "fact": "Cała góra to jego teren. Pilnuje jej dzień i noc, a gdy góra ucierpi, sadzi na niej drzewa."
+ },
+ "311": {
+  "kind": "Pokémon Kibic",
+  "hint": "Mały biały stworek z czerwonymi uszami i czerwonym plusem na policzkach.",
+  "fact": "Zawsze kibicuje kolegom! Gdy ktoś z drużyny dobrze walczy, sypie z radości iskierkami."
+ },
+ "312": {
+  "kind": "Pokémon Kibic",
+  "hint": "Mały biały stworek z niebieskimi uszami i niebieskim minusem na policzkach.",
+  "fact": "Bardziej dba o kibicowanie kolegom niż o siebie — puszcza dla nich fontanny iskier. Najlepszy przyjaciel Plusle!"
+ },
+ "322": {
+  "kind": "Pokémon Gapa",
+  "hint": "Żółty wielbłądek z zielonym garbem i sennymi oczkami.",
+  "fact": "Nawet nie zauważa, gdy ktoś go uderzy, ale nie znosi być głodny. W środku ma gorącą magmę."
+ },
+ "323": {
+  "kind": "Pokémon Erupcja",
+  "hint": "Czerwono-brązowy wielbłąd z dwoma szarymi wulkanami na grzbiecie.",
+  "fact": "W jego ciele jest wulkan. Gdy się zdenerwuje, garby na grzbiecie wybuchają gorącą lawą!"
+ },
+ "327": {
+  "kind": "Pokémon Panda w Kropki",
+  "hint": "Kremowa pandka z czerwonymi plamkami na uszach i buzi, chwieje się na nogach.",
+  "fact": "Każdy taki Pokémon na świecie ma inny wzór plamek! Chodzi tak chwiejnie, że wygląda, jakby tańczył."
+ },
+ "339": {
+  "kind": "Pokémon Wąsy",
+  "hint": "Mała szaro-niebieska rybka z dwoma długimi wąsami.",
+  "fact": "Chowa się w błocie i wystawia tylko wąsy — działają jak radar i wyczuwają jedzenie."
+ },
+ "340": {
+  "kind": "Pokémon Wąsy",
+  "hint": "Wielki niebieski sum z żółtymi wąsami i znakiem jak litera W na głowie.",
+  "fact": "Gdy ktoś zbliży się do jego stawu, rzuca się tak mocno, że wywołuje trzęsienie ziemi!"
+ },
+ "382": {
+  "kind": "Pokémon Głębia Morska",
+  "hint": "Ogromny niebieski wieloryb z czerwonymi liniami i wielkimi płetwami jak skrzydła.",
+  "fact": "Potrafi przywołać deszczowe chmury na całe niebo. Kiedyś uratował ludzi, którym brakowało wody."
+ },
+ "383": {
+  "kind": "Pokémon Kontynent",
+  "hint": "Ogromny czerwony potwór jak dinozaur, z szarymi kolcami i czarnymi wzorami.",
+  "fact": "Legenda mówi, że wyniósł z morza lądy i powiększył kontynenty. Po wielkiej walce z Kyogre zasnął."
+ },
+ "435": {
+  "kind": "Pokémon Skunks",
+  "hint": "Fioletowy skunks z białym paskiem i wielkim puszystym ogonem nad głową.",
+  "fact": "Pryska z ogona okropnie śmierdzącym płynem — trafia aż na 50 metrów!"
+ },
+ "454": {
+  "kind": "Pokémon Trująca Paszcza",
+  "hint": "Niebiesko-czarna żaba na dwóch nogach, z czerwonymi pazurami i pomarańczowym workiem na gardle.",
+  "fact": "Na pazurach przy pięściach ma silną truciznę. Gdy nadyma worek na gardle, bulgocze."
+ },
+ "456": {
+  "kind": "Pokémon Skrzydlata Ryba",
+  "hint": "Niebieska rybka z różowymi płetwami ogona w kształcie motyla.",
+  "fact": "Gdy długo grzeje się w słońcu, wzory na jej ogonie świecą w ciemności."
+ },
+ "457": {
+  "kind": "Pokémon Neon",
+  "hint": "Niebieska ryba-motyl z czterema płetwami ogona w różowe wzory.",
+  "fact": "Żyje na dnie głębokiego morza. Wabi jedzenie, mrugając świecącymi wzorami na płetwach."
+ },
+ "467": {
+  "kind": "Pokémon Wybuch",
+  "hint": "Czerwono-żółty stwór z rękami jak armaty i płomieniami na głowie.",
+  "fact": "Strzela z rąk kulami ognia gorętszymi niż 2000 stopni. Mieszka w kraterach wulkanów."
+ },
+ "474": {
+  "kind": "Pokémon Wirtualny",
+  "hint": "Różowo-niebieski stworek z głową, która unosi się osobno od ciała, i zakręconymi oczami.",
+  "fact": "Dostał nowy program, żeby był lepszy — ale od tego zaczął się zachowywać bardzo dziwnie!"
+ },
+ "475": {
+  "kind": "Pokémon Ostrze",
+  "hint": "Biało-zielony wojownik z długimi ostrzami na łokciach i grzebieniem jak hełm.",
+  "fact": "Mistrz dobrych manier i walki mieczem. Ostrza na łokciach wydłużają mu się w czasie walki."
+ },
+ "513": {
+  "kind": "Pokémon Wysoka Temperatura",
+  "hint": "Czerwono-kremowa małpka z czubkiem włosów w kształcie płomienia.",
+  "fact": "Gdy się złości, jej czubek robi się bardzo gorący. Piecze na nim jagody!"
+ },
+ "514": {
+  "kind": "Pokémon Żar",
+  "hint": "Czerwona małpa z płonącym ogonem i grzywą jak ogień.",
+  "fact": "Uwielbia słodycze, bo dają energię ogniowi, który płonie w jej ciele."
+ },
+ "519": {
+  "kind": "Pokémon Gołąbek",
+  "hint": "Mały szary gołąbek z różowymi oczkami i czarnym dziobkiem.",
+  "fact": "Bardzo się stara słuchać trenera, ale trudne polecenia czasem mu się mylą."
+ },
+ "520": {
+  "kind": "Pokémon Dziki Gołąb",
+  "hint": "Szaro-zielony ptak z czarnym czubkiem na głowie, większy od gołąbka.",
+  "fact": "Zawsze wraca do swojego trenera, choćby był bardzo, bardzo daleko."
+ },
+ "521": {
+  "kind": "Pokémon Dumny",
+  "hint": "Duży ptak jak bażant, z zielonym brzuchem i czerwoną maską (samiec ma długie pióra na głowie).",
+  "fact": "Samce machają piórami na głowie, żeby straszyć wrogów. Samice latają lepiej niż samce!"
+ },
+ "528": {
+  "kind": "Pokémon Zalotnik",
+  "hint": "Niebieski nietoperz z różowym noskiem w kształcie serca i puszystą szyją.",
+  "fact": "Z noska puszcza fale dźwiękowe — niektóre są tak silne, że kruszą skały."
+ },
+ "558": {
+  "kind": "Pokémon Kamienny Dom",
+  "hint": "Pomarańczowy krab, który dźwiga na grzbiecie wielki prostokątny kamień jak dom.",
+  "fact": "Walczą o teren — przegrywa ten, któremu pęknie kamień na grzbiecie."
+ },
+ "559": {
+  "kind": "Pokémon Linienie",
+  "hint": "Mały żółty stworek z czerwonym czubkiem, podciąga swoją skórę jak za duże spodnie.",
+  "fact": "Jego skóra jest jak guma. Podciąga ją aż pod szyję, żeby ciosy mniej bolały."
+ },
+ "560": {
+  "kind": "Pokémon Chuligan",
+  "hint": "Żółto-czerwony stwór z czubem jak u punka i luźną skórą jak spodnie.",
+  "fact": "Chodzą w grupach i przeganiają każdego ze swojego terenu. Plują kwaśną śliną."
+ },
+ "566": {
+  "kind": "Pokémon Pierwszy Ptak",
+  "hint": "Kolorowy ptaszek-dinozaur z żółtym dziobem i czerwono-niebieskimi piórami.",
+  "fact": "Wskrzeszony ze skamieliny przodek ptaków. Nie umiał latać — skakał z gałęzi na gałąź."
+ },
+ "567": {
+  "kind": "Pokémon Pierwszy Ptak",
+  "hint": "Kolorowy ptak-dinozaur z dużymi czerwono-niebieskimi skrzydłami i długim ogonem.",
+  "fact": "Są mądre i polują razem. Żeby wzlecieć, muszą się najpierw mocno rozpędzić."
+ },
+ "583": {
+  "kind": "Pokémon Lodowy Śnieg",
+  "hint": "Lody w waflu z dwiema gałkami, z buzią i rączkami z lodu.",
+  "fact": "Mieszka w śnieżnych górach. W epoce lodowcowej przeniósł się na południe."
+ },
+ "584": {
+  "kind": "Pokémon Śnieżyca",
+  "hint": "Dwie gałki lodów z buziami, połączone wspólnym waflem.",
+  "fact": "Pije dużo wody, robi z niej w środku śniegowe chmury i atakuje wrogów śnieżycą."
+ },
+ "598": {
+  "kind": "Pokémon Kolczasty Strąk",
+  "hint": "Metalowa kula z kolcami i trzema długimi czułkami zakończonymi kolczastymi kulkami.",
+  "fact": "Walczy, wymachując trzema kolczastymi czułkami. Jednym uderzeniem kruszy wielki głaz."
+ },
+ "602": {
+  "kind": "Pokémon Elektryczna Ryba",
+  "hint": "Malutka biała rybka jak węgorzyk, z żółtymi kropkami i zębatym pyszczkiem.",
+  "fact": "Sam jest słaby, ale gdy wiele połączy się w łańcuch, są silne jak piorun."
+ },
+ "603": {
+  "kind": "Pokémon Elektryczna Ryba",
+  "hint": "Niebieski węgorz z żółtymi kropkami na bokach i okrągłymi płetwami.",
+  "fact": "Owija się wokół wroga i razi go prądem z żółtych kropek na ciele."
+ },
+ "604": {
+  "kind": "Pokémon Elektryczna Ryba",
+  "hint": "Wielki granatowy węgorz z rękami, czerwonymi płetwami i okrągłą paszczą pełną zębów.",
+  "fact": "Wychodzi z morza na rękach, łapie zdobycz na brzegu i od razu ciągnie ją do wody."
+ },
+ "643": {
+  "kind": "Pokémon Wielka Biel",
+  "hint": "Wielki biały smok z puszystymi skrzydłami i ogonem jak silnik odrzutowy.",
+  "fact": "Pokémon z legend. Z jego ogona buchają płomienie, które palą wszystko dookoła."
+ },
+ "644": {
+  "kind": "Pokémon Głęboka Czerń",
+  "hint": "Wielki czarny smok z czerwonymi oczami, ogromnymi skrzydłami i ogonem jak generator.",
+  "fact": "Chowa się w burzowych chmurach i lata nad regionem Unova. Prąd wytwarza w ogonie."
+ },
+ "647": {
+  "kind": "Pokémon Źrebak",
+  "hint": "Mały kremowy konik z czerwoną grzywą, niebieskimi kopytami i rogiem na czole.",
+  "fact": "Strzela wodą z kopyt i dzięki temu ślizga się po wodzie. W walce najlepszy jest w kopniakach."
+ },
+ "650": {
+  "kind": "Pokémon Kolczasty Orzech",
+  "hint": "Mały zielono-brązowy stworek z kolczastym zielonym kapturem na głowie.",
+  "fact": "Kolce na głowie są zwykle miękkie. Gdy je napnie, robią się tak twarde, że przebijają skałę."
+ },
+ "651": {
+  "kind": "Pokémon Kolczasta Zbroja",
+  "hint": "Okrągły zielony stwór w twardej skorupie z kolcami, jak mały rycerz.",
+  "fact": "Odbija ataki twardą skorupą, a potem oddaje ostrymi kolcami."
+ },
+ "652": {
+  "kind": "Pokémon Kolczasta Zbroja",
+  "hint": "Duży zielono-brązowy wojownik w kolczastej zbroi, z tarczami na rękach.",
+  "fact": "Jego Szarża może przewrócić czołg! Chroni przyjaciół, zasłaniając ich własnym ciałem."
+ },
+ "654": {
+  "kind": "Pokémon Lis",
+  "hint": "Żółty lisek na dwóch nogach, z patyczkiem w ogonie i pomarańczowym futerkiem w uszach.",
+  "fact": "Nosi patyczek w ogonie. Pociera go futrem, aż patyk się zapali — i rusza do walki!"
+ },
+ "655": {
+  "kind": "Pokémon Lis",
+  "hint": "Wysoki lis-czarodziej w czerwonym futrze jak suknia, trzyma płonącą różdżkę.",
+  "fact": "Patrzy w płomień na końcu różdżki, żeby się skupić — i wtedy widzi przyszłość."
+ },
+ "681": {
+  "kind": "Pokémon Królewski Miecz",
+  "hint": "Złoto-czarny miecz z jednym okiem, schowany za wielką tarczą.",
+  "fact": "Przez wieki służył królom. Potrafi zmieniać się z tarczy w miecz i z powrotem."
+ },
+ "696": {
+  "kind": "Pokémon Następca Tronu",
+  "hint": "Mały brązowy dinozaur z wielką głową i białymi kolcami jak broda.",
+  "fact": "Wskrzeszony ze skamieliny. Gdy coś mu się nie podoba, wpada w złość i szaleje."
+ },
+ "697": {
+  "kind": "Pokémon Tyran",
+  "hint": "Wielki brązowo-czerwony T-rex z białą brodą z kolców i ogromną paszczą.",
+  "fact": "Jego szczęki kruszą metal jak papier. W dawnych czasach był niepokonany."
+ },
+ "702": {
+  "kind": "Pokémon Antena",
+  "hint": "Malutka pomarańczowa myszka z wąsami jak antenki i ogonkiem jak kabel.",
+  "fact": "Wąsy to anteny! Wysyła nimi fale i rozmawia z przyjaciółmi bardzo daleko."
+ },
+ "710": {
+  "kind": "Pokémon Dynia",
+  "hint": "Mała brązowa dynia z buzią i pomarańczowymi oczkami, z listkiem na czubku.",
+  "fact": "W dyni mieszka duszek. Gdy zachodzi słońce, robi się wesoły i ruchliwy."
+ },
+ "711": {
+  "kind": "Pokémon Dynia",
+  "hint": "Brązowa dynia z długimi pomarańczowymi włosami jak rączki i figlarnym uśmiechem.",
+  "fact": "Krąży nocą po ulicach i śpiewa upiornym głosem. Kto usłyszy jego piosenkę, dostaje gęsiej skórki!"
+ },
+ "715": {
+  "kind": "Pokémon Fala Dźwiękowa",
+  "hint": "Fioletowo-czarny smok-nietoperz z wielkimi uszami jak głośniki i zielonymi skrzydłami.",
+  "fact": "Lata w bezksiężycowe noce. W ciemności nikt nie może go pokonać."
+ },
+ "716": {
+  "kind": "Pokémon Życie",
+  "hint": "Niebieski jeleń z wielkim, tęczowym porożem jak gałęzie drzewa.",
+  "fact": "Legenda mówi, że daje wieczne życie. Przespał tysiąc lat jako drzewo."
+ },
+ "717": {
+  "kind": "Pokémon Zniszczenie",
+  "hint": "Ogromny czerwono-czarny ptak w kształcie litery Y.",
+  "fact": "Gdy rozkłada świecące na czerwono skrzydła, wysysa energię ze wszystkiego dookoła. Jego przeciwieństwo to Xerneas."
+ },
+ "721": {
+  "kind": "Pokémon Para",
+  "hint": "Czerwony stwór z wielkim pierścieniem na grzbiecie i dwiema rurami jak ramiona.",
+  "fact": "Wypuszcza kłęby pary i znika w gęstej mgle. Mieszka w górach, gdzie nie chodzą ludzie."
+ },
+ "733": {
+  "kind": "Pokémon Armata",
+  "hint": "Czarno-biały tukan z ogromnym kolorowym dziobem — żółtym, czerwonym i białym.",
+  "fact": "W walce jego dziób robi się gorący jak wrząca woda i parzy przy uderzeniu."
+ },
+ "736": {
+  "kind": "Pokémon Larwa",
+  "hint": "Mała biała larwa z wielkimi pomarańczowymi szczękami.",
+  "fact": "Mocnymi szczękami zdrapuje korę z drzew i pije sok. Zwykle mieszka pod ziemią."
+ },
+ "737": {
+  "kind": "Pokémon Bateria",
+  "hint": "Zielono-biały owad w kształcie kwadratowej baterii.",
+  "fact": "Magazynuje w sobie prąd. Na biwaku ludzie się cieszą, gdy jest z nimi — działa jak powerbank!"
+ },
+ "738": {
+  "kind": "Pokémon Jelonek",
+  "hint": "Niebieski chrząszcz ze skrzydłami i ogromnymi żółtymi szczękami jak szczypce.",
+  "fact": "Lata szybko, zbiera prąd w wielkich szczękach, a potem razi nim wrogów."
+ },
+ "758": {
+  "kind": "Pokémon Trująca Jaszczurka",
+  "hint": "Czarna, smukła jaszczurka z różowymi wzorami na pysku i ogonie.",
+  "fact": "Są tylko samice! Wypuszcza trujący dym o słodkim zapachu."
+ },
+ "861": {
+  "kind": "Pokémon Siłacz",
+  "hint": "Wielki czarno-fioletowy stwór, któremu długie włosy oplatają ciało jak mięśnie.",
+  "fact": "Włosy owinięte wokół ciała dodają mu siły — jest silniejszy nawet od Machampa."
+ },
+ "936": {
+  "kind": "Pokémon Ognisty Wojownik",
+  "hint": "Rycerz w czerwono-złotej zbroi z hełmem i działkami na rękach.",
+  "fact": "Ewoluował dzięki zbroi słynnego wojownika. Jest bardzo wierny swojemu trenerowi."
+ },
+ "976": {
+  "kind": "Pokémon Zrzucanie",
+  "hint": "Długa srebrno-różowa ryba z płetwą jak miecz i czerwonym ogonem.",
+  "fact": "Gdy zrzuci niepotrzebne kawałki ciała, robi się bystrzejsza, a jej moce psychiczne rosną."
+ },
+ "986": {
+  "kind": "Pokémon Paradoks",
+  "hint": "Ogromny czerwony grzyb w białe kropki, z kłami i długimi pnączami.",
+  "fact": "Przybył z dawnych czasów — to pradawny krewny Amoonguss. Opisała go stara księga."
+ },
+ "988": {
+  "kind": "Pokémon Paradoks",
+  "hint": "Wielka biało-pomarańczowa ćma na sześciu nogach, ze skrzydłami jak płomienie; nie lata.",
+  "fact": "Przybył z dawnych czasów — to pradawny krewny Volcarony. Opisała go stara księga."
+ },
+ "993": {
+  "kind": "Pokémon Paradoks",
+  "hint": "Granatowy robot z czarnymi skrzydłami, białą szyją i głowami na końcach rąk.",
+  "fact": "Przybył z przyszłości — wygląda jak Hydreigon z metalu."
+ },
+ "994": {
+  "kind": "Pokémon Paradoks",
+  "hint": "Metalowa ćma ze skrzydłami jak czerwone płomienie i żółtą głową.",
+  "fact": "Przybył z przyszłości — wygląda jak Volcarona-robot. Jedno czasopismo pisało, że to UFO!"
+ },
+ "1007": {
+  "kind": "Pokémon Paradoks",
+  "hint": "Czerwono-biały smok-jaszczur z piórami na głowie, biega na dwóch nogach.",
+  "fact": "Przybył z dawnych czasów. Mówi się, że gołymi pięściami rozłupał ziemię. Można na nim jeździć jak na motorze!"
+ },
+ "1008": {
+  "kind": "Pokémon Paradoks",
+  "hint": "Fioletowy smok-robot ze świecącą anteną na głowie, wygląda jak motor.",
+  "fact": "Przybył z przyszłości. Wygląda jak Cyclizar, ale jest dużo silniejszy. Można na nim jeździć!"
  }
 }
