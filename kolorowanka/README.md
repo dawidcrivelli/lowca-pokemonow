@@ -21,6 +21,23 @@ Gemini, przykładowe polecenie: „Zamień tę kartę w kolorowankę dla dzieci:
 | Charizard V | Brilliant Stars 017 | `charizard-v.png` | — |
 | Mewtwo ex | Paradox Rift 058 | `mewtwo-ex.png` | — |
 
+Woda (`woda.txt`, 2 strony A4):
+
+| karta | zestaw, numer | plik |
+|---|---|---|
+| Gyarados V-UNION (z Gemini, nie ma takiej karty) | — | `gyarados-v-union.jpeg` → `-1.png` … `-4.png` |
+| Greninja V-UNION | SWSH Black Star Promos SWSH155–158 | `greninja-v-union.jpeg` → `-1.png` … `-4.png` |
+| Psyduck (Illustration Rare) | 151 175 | `psyduck-151.png` |
+| Misty's Psyduck (Illustration Rare) | Destined Rivals 193 | `psyduck-misty.png` |
+| Psyduck | Evolving Skies 024 | `psyduck-es.png` |
+| Slowpoke & Psyduck GX | Unified Minds 35 | `slowpoke-psyduck-gx.png` |
+| Blastoise ex | 151 009 | `blastoise-ex.png` |
+| Blastoise V | SWSH Black Star Promos SWSH101 | `blastoise-v.png` |
+| Kyogre V | Crown Zenith 037 | `kyogre-v.png` |
+| Suicune V | Evolving Skies 031 | `suicune-v.png` |
+| Lapras VMAX | Sword & Shield 050 | `lapras-vmax.png` |
+| Vaporeon VMAX | Evolving Skies 030 | `vaporeon-vmax.png` |
+
 V-UNION w całości: sklej 4 części w jeden obraz dla Gemini, kontur z Gemini potnij z powrotem na 4:
 
 ```sh
@@ -32,6 +49,7 @@ Druk (z katalogu głównego repo, w skali 100 %):
 
 ```sh
 python3 tools/print_cards.py kolorowanka/a4.txt -o kolorowanka/a4.pdf   # wszystkie 9 na jednej A4, prawdziwy rozmiar + linijki
+python3 tools/print_cards.py kolorowanka/woda.txt -o kolorowanka/woda.pdf   # woda: 18 kart na 2 stronach A4
 ```
 
 Pliki: PNG (8 bit, bez przeplotu) albo JPG/JPEG (rozszerzenie w liście jak w pliku), proporcje karty 63:88 — inne zostaną rozciągnięte.
