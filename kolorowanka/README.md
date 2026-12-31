@@ -28,7 +28,7 @@ Woda (`woda.txt`, 2 strony A4):
 | Gyarados V-UNION (z Gemini, nie ma takiej karty) | — | `gyarados-v-union.jpeg` → `-1.png` … `-4.png` |
 | Greninja V-UNION | SWSH Black Star Promos SWSH155–158 | `greninja-v-union.jpeg` → `-1.png` … `-4.png` |
 | Psyduck (Illustration Rare) | 151 175 | `psyduck-151.png` |
-| Misty's Psyduck (Illustration Rare) | Destined Rivals 193 | `psyduck-misty.png` |
+| Charizard VMAX | Darkness Ablaze 020 | `charizard-vmax.png` |
 | Psyduck | Evolving Skies 024 | `psyduck-es.png` |
 | Raichu GX | Shining Legends 29 | `raichu-gx.png` |
 | Blastoise ex | 151 009 | `blastoise-ex.png` |

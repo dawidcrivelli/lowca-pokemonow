@@ -5,7 +5,7 @@
 1 kolorowanka/kontury/psyduck-151.jpeg
 1 kolorowanka/kontury/gyarados-v-union-3.png
 1 kolorowanka/kontury/gyarados-v-union-4.png
-1 kolorowanka/kontury/psyduck-misty.jpeg
+1 kolorowanka/kontury/charizard-vmax.jpeg
 1 kolorowanka/kontury/psyduck-es.jpeg
 1 kolorowanka/kontury/raichu-gx.jpeg
 1 kolorowanka/kontury/blastoise-ex.jpeg
