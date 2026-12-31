@@ -30,7 +30,7 @@ Woda (`woda.txt`, 2 strony A4):
 | Psyduck (Illustration Rare) | 151 175 | `psyduck-151.png` |
 | Misty's Psyduck (Illustration Rare) | Destined Rivals 193 | `psyduck-misty.png` |
 | Psyduck | Evolving Skies 024 | `psyduck-es.png` |
-| Slowpoke & Psyduck GX | Unified Minds 35 | `slowpoke-psyduck-gx.png` |
+| Raichu GX | Shining Legends 29 | `raichu-gx.png` |
 | Blastoise ex | 151 009 | `blastoise-ex.png` |
 | Blastoise V | SWSH Black Star Promos SWSH101 | `blastoise-v.png` |
 | Kyogre V | Crown Zenith 037 | `kyogre-v.png` |

@@ -7,7 +7,7 @@
 1 kolorowanka/kontury/gyarados-v-union-4.png
 1 kolorowanka/kontury/psyduck-misty.jpeg
 1 kolorowanka/kontury/psyduck-es.jpeg
-1 kolorowanka/kontury/slowpoke-psyduck-gx.jpeg
+1 kolorowanka/kontury/raichu-gx.jpeg
 1 kolorowanka/kontury/blastoise-ex.jpeg
 # strona 2: Greninja V-UNION + legendy
 1 kolorowanka/kontury/greninja-v-union-1.png
