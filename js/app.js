@@ -182,7 +182,8 @@ function zoom(src, thumbs = []) {
 }
 function zoomShow(dir = 0) {
   const n = Z.list.length, nav = n > 1;
-  el.zoom.innerHTML = `<img src="${Z.list[Z.i]}" alt="" class="${dir ? (dir > 0 ? 'in-r' : 'in-l') : ''}">`
+  Z.file = imageFile(Z.list[Z.i]);   // gotowy plik do zapisu: udostępnianie musi ruszyć zaraz po dotknięciu
+  el.zoom.innerHTML = `<img src="${Z.list[Z.i]}" alt="" class="${dir ? (dir > 0 ? 'in-r' : 'in-l') : ''}"><button class="zs" data-zsave aria-label="Zapisz obrazek">⬇️</button>`
     + (nav ? `<button class="zp" data-zs="-1" aria-label="Poprzednia" ${Z.i ? '' : 'disabled'}>‹</button><button class="zn" data-zs="1" aria-label="Następna" ${Z.i < n - 1 ? '' : 'disabled'}>›</button><b class="zc">${Z.i + 1} / ${n}</b>` : '');
   for (const k of [Z.i - 1, Z.i + 1]) if (Z.list[k]) new Image().src = Z.list[k];   // sąsiednie od razu gotowe
 }
@@ -203,12 +204,23 @@ el.zoom.addEventListener('pointerup', e => {
   if (!zt) return;
   const dx = e.clientX - zt.x, dy = e.clientY - zt.y, moved = zt.moved; zt = null;
   const b = e.target.closest('[data-zs]');
+  if (!moved && e.target.closest('[data-zsave]')) return saveImage();
   if (!moved) return b ? zoomStep(+b.dataset.zs) : zoomClose();   // dotknięcie: strzałka albo zamknij
   if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 50 && Z.list.length > 1) zoomStep(dx < 0 ? 1 : -1);
   else if (Math.abs(dy) > 60) zoomClose();
   else zoomShow();
 });
 el.zoom.addEventListener('pointercancel', () => { zt = null; zoomShow(); });
+/* zapis obrazka z pełnego ekranu (obrazek bez menu przytrzymania, bo palec przesuwa karty): telefon — arkusz udostępniania
+   („Zapisz obraz”), komputer — plik; nazwa z adresu: swsh9-45_hires.png, me2pt5-20-large.png */
+const imageFile = url => fetch(url).then(r => r.blob())
+  .then(b => new File([b], url.split('/').slice(-2).join('-').replace(/(\.png)?$/, '.png'), { type: b.type }), () => null);
+async function saveImage() {
+  const file = await Z.file;
+  if (!file) return window.open(Z.list[Z.i]);   // bez dostępu do pliku: obrazek w nowej karcie, tam przytrzymanie działa
+  if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) return navigator.share({ files: [file] }).catch(() => {});
+  download(file, file.name);
+}
 
 /* ================= ŁOWY ================= */
 function showSugg() {
@@ -775,10 +787,9 @@ function setCaught(sp, got) {
   save(); renderAll(); blip(got ? 880 : 300, .1);
   say(`${got ? 'Złapany' : 'Wypuszczony'}: <b>${esc(sp.name)}</b>.`, got ? 'good' : '');
 }
-function download(obj, name) {
+function download(blob, name) {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 1)], { type: 'application/json' }));
-  a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+  a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
 let editBar = null;
 function toggleEdit() {
@@ -807,7 +818,7 @@ function toggleEdit() {
 function editBarClick(e) {
   const b = e.target.closest('[data-eb]'); if (!b) return;
   ({
-    export() { download(DB, `lowca-pokemonow-${new Date().toISOString().slice(0, 10)}.json`); },
+    export() { download(new Blob([JSON.stringify(DB, null, 1)], { type: 'application/json' }), `lowca-pokemonow-${new Date().toISOString().slice(0, 10)}.json`); },
     import() {
       const inp = Object.assign(document.createElement('input'), { type: 'file', accept: 'application/json,.json' });
       inp.onchange = async () => {

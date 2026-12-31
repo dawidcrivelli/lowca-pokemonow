@@ -40,7 +40,7 @@ function get(p) {
   await ws.send('Runtime.enable');
   await ws.send('Page.addScriptToEvaluateOnNewDocument', { source: "window.__errs=[];addEventListener('error',e=>__errs.push((e.message||String(e.target?.src))+' @'+e.filename+':'+e.lineno),true)" });
   await ws.send('Emulation.setDeviceMetricsOverride', { width: 430, height: 2600, deviceScaleFactor: 1, mobile: true });
-  await ws.send('Page.navigate', { url: 'file://' + path.join(root, 'index.html') });
+  await ws.send('Page.navigate', { url: process.env.APP_URL || 'file://' + path.join(root, 'index.html') });   // APP_URL=http://…: z service workerem
   await sleep(2200);
 
   for (const s of steps) {

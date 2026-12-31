@@ -1,0 +1,9 @@
+[
+  { "name": "all", "js": "localStorage.setItem('pokeTracker.v1',JSON.stringify({caught:Object.fromEntries(Array.from({length:151},(_,i)=>[i+1,{t:1}])),settings:{sound:false}}));location.reload()", "wait": 3000 },
+  { "name": "galeria", "js": "document.querySelector('.tile[data-id=\"25\"]').click()", "wait": 2500 },
+  { "name": "karty", "print": true, "js": "document.querySelectorAll('.m-vars [data-zoom]').length + ' kart w galerii'" },
+  { "name": "zoom", "js": "document.querySelector('.m-vars [data-zoom]').click()", "wait": 3000, "shot": "save_zoom.png", "h": 900 },
+  { "name": "komputer", "print": true, "js": "new Promise(res => { HTMLAnchorElement.prototype.click = function () { res('pobieranie: ' + this.download); }; const b = document.querySelector('[data-zsave]'), o = { bubbles: true, clientX: 400, clientY: 30 }; b.dispatchEvent(new PointerEvent('pointerdown', o)); b.dispatchEvent(new PointerEvent('pointerup', o)); setTimeout(() => res('nic'), 3000); })" },
+  { "name": "telefon", "print": true, "js": "new Promise(res => { matchMedia = () => ({ matches: true }); navigator.canShare = () => true; navigator.share = d => { res('udostępnianie: ' + d.files[0].name); return Promise.resolve(); }; const b = document.querySelector('[data-zsave]'), o = { bubbles: true, clientX: 400, clientY: 30 }; b.dispatchEvent(new PointerEvent('pointerdown', o)); b.dispatchEvent(new PointerEvent('pointerup', o)); setTimeout(() => res('nic'), 3000); })" },
+  { "name": "otwarte", "print": true, "js": "document.querySelector('#zoom').hidden ? 'zamknięty' : 'pełny ekran nadal otwarty'" }
+]
