@@ -76,6 +76,7 @@ PL = {
 993: ("Pokémon Paradoks", "Granatowy robot z czarnymi skrzydłami, białą szyją i głowami na końcach rąk.", "Przybył z przyszłości — wygląda jak Hydreigon z metalu."),
 994: ("Pokémon Paradoks", "Metalowa ćma ze skrzydłami jak czerwone płomienie i żółtą głową.", "Przybył z przyszłości — wygląda jak Volcarona-robot. Jedno czasopismo pisało, że to UFO!"),
 1007: ("Pokémon Paradoks", "Czerwono-biały smok-jaszczur z piórami na głowie, biega na dwóch nogach.", "Przybył z dawnych czasów. Mówi się, że gołymi pięściami rozłupał ziemię. Można na nim jeździć jak na motorze!"),
+471: ("Pokémon Świeży Śnieg", "Jasnoniebieski lisek z ciemnoniebieskimi rombami na uszach, ogonie i czole.", "Potrafi zamrozić swoje futerko, aż włoski sterczą jak lodowe igły. To jedna z ewolucji Eevee — ta od zimna!"),
 1008: ("Pokémon Paradoks", "Fioletowy smok-robot ze świecącą anteną na głowie, wygląda jak motor.", "Przybył z przyszłości. Wygląda jak Cyclizar, ale jest dużo silniejszy. Można na nim jeździć!"),
 }
 ATK = {"Flashing Bolt": "Błyskający Grom", "Powered Ball": "Kula Mocy", "Shining Blaze": "Lśniący Płomień", "Steel Tackle": "Stalowa Szarża", "Metal Claw": "Metalowy Pazur",
@@ -91,7 +92,8 @@ ATK = {"Flashing Bolt": "Błyskający Grom", "Powered Ball": "Kula Mocy", "Shini
  "Giga Impact": "Giga Uderzenie", "Cross-Cut": "Cięcie na Krzyż", "Dark Edge": "Mroczna Krawędź", "Dual Turbo": "Podwójne Turbo", "Feather Rondo": "Piórkowe Rondo",
  "Mach Bolt": "Błyskawica Mach", "Circuit Cannon": "Działo Obwodów", "Knuckle Sandwich": "Kanapka z Pięści", "Flame Cannon": "Płomienne Działo", "Slim Screw": "Smukła Śruba",
  "Rampaging Hammer": "Szalejący Młot", "Burning Turbulence": "Płonące Turbulencje", "Baryon Beam": "Promień Barionowy", "Heat Ray": "Promień Żaru",
- "Rampaging Fang": "Szalejący Kieł", "Lightning Laser": "Błyskawiczny Laser"}
+ "Rampaging Fang": "Szalejący Kieł", "Lightning Laser": "Błyskawiczny Laser",
+ "Permeating Chill": "Przenikliwy Chłód"}
 MOVES = {"sacred-fire": "Święty Ogień", "mystical-fire": "Mistyczny Ogień", "autotomize": "Autotomia", "origin-pulse": "Puls Praźródła", "precipice-blades": "Ostrza Urwiska",
  "flame-burst": "Wybuch Płomienia", "fusion-flare": "Płomień Fuzji", "blue-flare": "Niebieski Płomień", "fusion-bolt": "Piorun Fuzji", "bolt-strike": "Uderzenie Pioruna",
  "secret-sword": "Tajny Miecz", "super-fang": "Super Kieł", "horn-leech": "Rogowa Pijawka", "oblivion-wing": "Skrzydło Zapomnienia", "steam-eruption": "Erupcja Pary",

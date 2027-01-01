@@ -205,6 +205,11 @@ body.editing .tile:not(.ghost):hover{border-color:#C4523C}
 .tile.peek{border-color:var(--amber);border-style:solid}
 .tile.peek img.ghost,.tile.peek .cardback .win img{filter:none}
 .tile.peek .nm{color:var(--ink);letter-spacing:0}
+.m-hero.ghost{-webkit-touch-callout:none;user-select:none}.m-hero.ghost .art{cursor:pointer}   /* okno niezłapanego: to samo na dużej sylwetce */
+.m-hero.peek img.ghost{filter:none}
+.m-hero .peek-tip{position:absolute;right:10px;bottom:8px;font-size:12px;font-weight:800;color:#9A8B70;opacity:.8;pointer-events:none}
+.m-hero.peek .peek-tip{visibility:hidden}
+.m-hero.peek + .m-body .m-hint .q{color:var(--ink)}
 .ep-nav{display:flex;align-items:center;gap:8px;margin:0 38px 12px 0}   /* miejsce na ✕ */
 .m-body.ep img.ghost{filter:none}   /* odcinek rozpoznaje się po kolorach; imię dalej ??? do przytrzymania */
 .ep-nav h2{flex:1;text-align:center}

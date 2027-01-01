@@ -3443,5 +3443,10 @@
   "kind": "Pokémon Paradoks",
   "hint": "Fioletowy smok-robot ze świecącą anteną na głowie, wygląda jak motor.",
   "fact": "Przybył z przyszłości. Wygląda jak Cyclizar, ale jest dużo silniejszy. Można na nim jeździć!"
+ },
+ "471": {
+  "kind": "Pokémon Świeży Śnieg",
+  "hint": "Jasnoniebieski lisek z ciemnoniebieskimi rombami na uszach, ogonie i czole.",
+  "fact": "Potrafi zamrozić swoje futerko, aż włoski sterczą jak lodowe igły. To jedna z ewolucji Eevee — ta od zimna!"
  }
 }

@@ -144,22 +144,24 @@ function renderProgress() {
 }
 function renderAll(freshId) { renderChips(); renderProgress(); renderGrid(freshId); }
 
-/* przytrzymanie sylwetki: chwilowo kolor i imię (też na głos) – dziecko zna obrazek, nie zna imienia; po puszczeniu znów ??? */
+/* przytrzymanie sylwetki: chwilowo kolor i imię (też na głos) – dziecko zna obrazek, nie zna imienia; po puszczeniu znów ???
+   siatka, okno odcinka i okno niezłapanego Pokémona (imię zamiast „Kto to za Pokémon?”) */
 const PEEK_MS = 450;
 let peekT, peeked, peekEnd = 0;
-document.addEventListener('pointerdown', e => {   // siatka i okno odcinka
-  const t = e.target.closest('.tile.ghost'); if (!t || editing) return;
+const peekLabel = t => t.querySelector('.nm') || el.modalBody.querySelector('.m-hint .q');
+document.addEventListener('pointerdown', e => {
+  const t = e.target.closest('.tile.ghost, .m-hero.ghost'); if (!t || editing) return;
   peekT = setTimeout(() => {
-    const { name } = byId(t.dataset.id);
-    peeked = t; t.classList.add('peek'); t.querySelector('.nm').textContent = name;
+    const { name } = byId(t.dataset.id), lbl = peekLabel(t);
+    peeked = { t, lbl, was: lbl.textContent }; t.classList.add('peek'); lbl.textContent = name;
     if (DB.settings.sound) speechSynthesis?.speak(Object.assign(new SpeechSynthesisUtterance(name), { lang: 'en-US' }));   // imiona angielskie, wymowa jak w bajce
   }, PEEK_MS);
 });
 ['pointerup', 'pointercancel'].forEach(ev => document.addEventListener(ev, () => {
   clearTimeout(peekT); if (!peeked) return;
-  peeked.classList.remove('peek'); peeked.querySelector('.nm').textContent = '???'; peeked = null; peekEnd = Date.now();
+  peeked.t.classList.remove('peek'); peeked.lbl.textContent = peeked.was; peeked = null; peekEnd = Date.now();
 }));
-document.addEventListener('contextmenu', e => { if (e.target.closest('.tile')) e.preventDefault(); });   // długie przytrzymanie bez menu telefonu
+document.addEventListener('contextmenu', e => { if (e.target.closest('.tile, .m-hero.ghost')) e.preventDefault(); });   // długie przytrzymanie bez menu telefonu
 el.grid.addEventListener('click', e => {
   const sp = byId(e.target.closest('.tile')?.dataset.id); if (!sp || Date.now() - peekEnd < 400) return;   // puszczenie po podglądzie ≠ dotknięcie
   if (editing) return setCaught(sp, !isCaught(sp.id));   // tryb rodzica: dotknięcie łapie / wypuszcza
@@ -387,7 +389,7 @@ function caughtCard(sp, fi = 0) {
 function hintCard(sp) {
   const size = sp.m >= 3 ? 'olbrzym' : sp.m >= 1.5 ? 'duży' : sp.m >= .7 ? 'średni' : 'mały';
   return `
-  <div class="m-hero"><div class="art">${art(sp, 'ghost')}</div></div>
+  <div class="m-hero ghost" data-id="${sp.id}"><div class="art">${art(sp, 'ghost')}</div><span class="peek-tip">👆 przytrzymaj</span></div>
   <div class="m-body">
     <div class="m-hint">
       <p class="q">Kto to za Pokémon?</p><p class="m-lat">${dexNo(sp)}</p><div class="lbl">PODPOWIEDŹ</div><p>${esc(sp.hint || '')}</p>
